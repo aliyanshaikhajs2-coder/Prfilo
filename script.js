@@ -2,7 +2,16 @@ const assignments = [
 
     // CSS ASSIGNMENTS (NEWEST FIRST)
     {
-        title: 'Class-Task',
+        title: 'Css-Task-11',
+        subject: 'CSS',
+        github: 'https://github.com/aliyanshaikhajs2-coder/all-assinement.git',
+        live: 'https://css-task-11-six.vercel.app/',
+        drive: 'https://drive.google.com/drive/folders/1G1Sdr6yLakpk1y3dvuNog5saeLSn9msj?usp=sharing'
+    },
+
+    
+    {
+        title: 'CSS-Task-10',
         subject: 'CSS',
         github: 'https://github.com/aliyanshaikhajs2-coder/all-assinement.git',
         live: 'https://class-task-two.vercel.app',
